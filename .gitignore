@@ -1,0 +1,21 @@
+# datasets & outputs
+data/
+datasets/
+outputs/
+logs/
+
+# model weights
+*.pth
+*.pt
+*.ckpt
+
+# python / notebook
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# env / OS
+.env
+*.yml
+Thumbs.db
+.DS_Store
